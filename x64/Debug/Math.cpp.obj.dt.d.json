@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\dev\\yeti\\yeti\\math.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\dev\\yeti\\yeti\\math.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
